@@ -1,0 +1,9 @@
+//Credential
+Username: admin
+Password: Test@123
+
+eSewa ID: 9806800001/2/3/4/5
+Password: Nepal@123
+MPIN: 1122 (for application only)
+Merchant ID/Service Code: EPAYTEST
+Token:123456
